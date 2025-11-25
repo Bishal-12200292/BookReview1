@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<head> <h2> Welcome to Book Review Registration Page! </h2></head>
+<style>
+
+    input{
+        display: block;
+        margin-bottom: 10px;
+    }
+</style>
+<body>
+
+    <form action="/register"  method="post">
+        <label for="username"> Username: </label> <input type="text" name="username" placeholder="Username"> 
+
+        <input type="email" name="email" placeholder="Email">
+
+        <input type="password" name="password" placeholder="Password"> <br>
+
+        <button type="submit">Register Now</button><br>
+    </form>
+
+</body>
+</html>
